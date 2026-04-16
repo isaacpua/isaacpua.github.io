@@ -32,6 +32,7 @@ export const getSanitizedConfig = (
       github: {
         username: config.github.username,
       },
+      name: config?.name,
       projects: {
         github: {
           display: config?.projects?.github?.display ?? true,
@@ -82,6 +83,7 @@ export const getSanitizedConfig = (
         telegram: config?.social?.telegram,
         researchGate: config?.social?.researchGate,
         discord: config?.social?.discord,
+        leetcode: config?.social?.leetcode,
       },
       resume: {
         fileUrl: config?.resume?.fileUrl || '',

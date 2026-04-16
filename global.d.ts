@@ -206,6 +206,11 @@ interface Social {
    * Discord username
    */
   discord?: string;
+
+  /**
+   * LeetCode username
+   */
+  leetcode?: string;
 }
 
 interface Resume {
@@ -316,6 +321,11 @@ interface Config {
    * GitHub config
    */
   github: Github;
+
+  /**
+   * Display name override (shown below avatar instead of GitHub profile name)
+   */
+  name?: string;
 
   /**
    * Vite's base url

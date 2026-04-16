@@ -63,6 +63,7 @@ export interface SanitizedSocial {
   phone?: string;
   email?: string;
   discord?: string;
+  leetcode?: string;
 }
 
 export interface SanitizedResume {
@@ -126,6 +127,7 @@ export interface SanitizedThemeConfig {
 
 export interface SanitizedConfig {
   github: SanitizedGithub;
+  name?: string;
   projects: SanitizedProjects;
   seo: SanitizedSEO;
   social: SanitizedSocial;

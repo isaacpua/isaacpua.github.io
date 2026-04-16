@@ -8,6 +8,7 @@ interface AvatarCardProps {
   loading: boolean;
   avatarRing: boolean;
   resumeFileUrl?: string;
+  name?: string;
 }
 
 /**
@@ -23,6 +24,7 @@ const AvatarCard: React.FC<AvatarCardProps> = ({
   loading,
   avatarRing,
   resumeFileUrl,
+  name,
 }): React.JSX.Element => {
   return (
     <div className="card shadow-lg card-sm bg-base-100">
@@ -48,7 +50,7 @@ const AvatarCard: React.FC<AvatarCardProps> = ({
             >
               {
                 <LazyImage
-                  src={profile.avatar ? profile.avatar : FALLBACK_IMAGE}
+                  src="/IsaacPic.jpeg"
                   alt={profile.name}
                   placeholder={skeleton({
                     widthCls: 'w-full',
@@ -66,7 +68,7 @@ const AvatarCard: React.FC<AvatarCardProps> = ({
               skeleton({ widthCls: 'w-48', heightCls: 'h-8' })
             ) : (
               <span className="text-base-content opacity-70">
-                {profile.name}
+                {name || profile.name}
               </span>
             )}
           </h5>
