@@ -82,7 +82,7 @@ const CONFIG = {
   //   fileUrl: '', // Uncomment and add a hosted PDF link to enable the Download Resume button
   // },
   resume: {
-    fileUrl: '',
+    fileUrl: '/resume/IsaacPua_Resume.pdf',
   },
   skills: [
     'Python',
