@@ -1,9 +1,10 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import GitProfile from './components/gitprofile.tsx';
+import App from './site/App.tsx';
+import './assets/index.css';
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
-    <GitProfile config={CONFIG} />
+    <App />
   </React.StrictMode>,
 );

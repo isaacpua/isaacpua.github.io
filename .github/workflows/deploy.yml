@@ -6,6 +6,10 @@ on:
 
   workflow_dispatch:
 
+  # Rebuild daily so the GitHub and LeetCode charts stay current.
+  schedule:
+    - cron: '0 18 * * *'
+
 permissions:
   contents: read
   pages: write
@@ -33,6 +37,12 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Fetch GitHub and LeetCode stats
+        run: npm run fetch-data
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build with vite
         run: npm run build

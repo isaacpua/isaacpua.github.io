@@ -51,9 +51,10 @@ const CONFIG = {
     },
   },
   seo: {
-    title: 'Portfolio of Isaac Pua',
-    description: 'Computer Science student at SMU. Software Engineering Intern at HTX.',
-    imageURL: '',
+    title: 'Isaac Pua · Software Engineer',
+    description:
+      'Isaac Pua: Computer Science at SMU, software engineer building AI agents. Incoming Software Engineer Intern at Dell Technologies.',
+    imageURL: 'https://isaacpua.com/IsaacPic.jpeg',
   },
   social: {
     linkedin: 'isaacpua',
